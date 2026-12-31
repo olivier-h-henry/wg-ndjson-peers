@@ -1,0 +1,1 @@
+Reads a WireGuard configuration from stdin using only the Go standard library and streams each peer block as an NDJSON record.
